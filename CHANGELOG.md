@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.1] - 2026-12-01
+
+### Changed
+
+- Relax the `money` dependency to `>= 6.13.1, < 7` so downstream applications can
+  upgrade within the 6.x series. OmniExchange only uses `Money::Currency.wrap` and
+  `subunit_to_unit`, which are unchanged across those releases.
+
 ## [3.0.0] - 2025-01-31
 
 ### Changed
