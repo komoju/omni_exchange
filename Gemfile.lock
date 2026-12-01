@@ -5,7 +5,7 @@ PATH
       base64 (~> 0.2.0)
       bigdecimal (~> 3)
       faraday (~> 2)
-      money (>= 6.13.1, < 7)
+      money (>= 6.13.1, < 8)
       racc (~> 1.4)
       stringio (~> 3.1.2)
 
